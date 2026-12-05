@@ -5,7 +5,7 @@ A team analysis of what drives profit margin in a company's transaction data acr
 
 Built for BUSA8000 Techniques in Business Analytics (Master of Business Analytics, Macquarie University). Group 4, five members.
 
-**My contribution:** [Add the sections you personally completed before publishing.]
+**My contribution:** I coordinated the project overall. I led the data cleaning and exploratory data analysis and the exploratory insights and visualisations, and I co-led the multiple linear regression and inference. I also assisted with the two-sample tests on sub-sample differences and with preparing the presentation.
 
 ## Tools and stack
 Python (pandas, NumPy, Matplotlib, SciPy and statsmodels). The analysis covers about 1.86 million transaction rows for FY2023 and FY2024.
